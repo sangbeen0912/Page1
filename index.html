@@ -30,6 +30,10 @@ html{scroll-padding-top:2rem;scroll-behavior:smooth}body{margin:0;background:var
 .hero-copy{padding:4rem var(--hero-gutter) clamp(2.5rem,7vh,6rem);text-align:left;align-self:end}
 .hero h1{font-family:"Black Han Sans","Malgun Gothic",sans-serif;line-height:1.03;font-weight:400;font-size:clamp(3.1rem,10vw,8.5rem);letter-spacing:-.035em}
 .hero-copy p{font-weight:700}
+.hero .title-art{width:min(48vw,42rem);margin:0;aspect-ratio:2172 / 472}
+.hero .tagline-art{width:min(28vw,25rem);margin:.25rem 0 0;aspect-ratio:2172 / 303}
+.hero .title-art img,.hero .tagline-art img{width:100%;height:100%;object-fit:cover}
+.hero .title-art img{object-position:center 55%}
 .features-grid{grid-template-columns:.95fr 1.15fr;align-items:center}
 .flow-rail{gap:0;border-top:1px solid var(--line)}
 .flow-rail li{border:0;padding:1.55rem 1.2rem 0 0;position:relative}
@@ -41,6 +45,8 @@ html{scroll-padding-top:2rem;scroll-behavior:smooth}body{margin:0;background:var
   .hero::after{display:none}
   .hero-image{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:1672 / 941;object-fit:contain}
   .hero-copy{width:100%;margin-top:-1.3rem;padding:2rem var(--hero-gutter);background:linear-gradient(0deg,var(--bg) 68%,transparent)}
+  .hero .title-art{width:min(100%,24rem)}
+  .hero .tagline-art{width:min(72%,17rem)}
   .features-grid{grid-template-columns:1fr}
   .flow-rail{border-top:0;border-left:1px solid var(--line);padding-left:1.2rem}
   .flow-rail li,.flow-rail li:not(:first-child){padding:0 0 1.4rem}
@@ -54,8 +60,8 @@ html{scroll-padding-top:2rem;scroll-behavior:smooth}body{margin:0;background:var
   <header class="hero">
     <img class="hero-image" src="images/cover-rift.png" alt="">
     <div class="hero-copy">
-      <h1>종말의 성좌</h1>
-      <p>악마의 침공을 막아라</p>
+      <h1 class="title-art"><img src="images/title-celestial.png" alt="종말의 성좌" width="2172" height="724"></h1>
+      <p class="tagline-art"><img src="images/tagline-celestial.png" alt="악마의 침공을 막아라" width="2172" height="724"></p>
     </div>
   </header>
   <p class="cover-caption">커버: 성좌의 시선과 붉은 하늘의 균열 · 콘셉트 이미지(AI 생성)　|　페이지 아이콘: AI 생성 콘셉트</p>
